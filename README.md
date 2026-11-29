@@ -18,6 +18,8 @@ This is the entry page of the project. Each part has its own repository with man
 | [**SpeedDOS**](https://github.com/FraEgg/SpeedDOS) | Firmware: SpeedDos26 – drive ROMs for 1541 and 1571, C64, C128 and VIC-20 kernals, manual / Laufwerks-ROMs für 1541 und 1571, C64-, C128- und VIC-20-Kernals, Handbuch |
 | [**Parallel port adapter**](https://github.com/FraEgg/commodore-1541-parallel-port-adapter-c64-c128-speeddos-dolphindos) | Accessory: parallel cable for 1541, 1541-II and 1571 to the user port / Zubehör: Parallelkabel für 1541, 1541-II und 1571 zum Userport |
 
+**PCBWay:** All boards can also be ordered as Shared Projects at PCBWay – [list](#ordering-the-boards-at-pcbway) / [Liste](#platinen-bei-pcbway-bestellen).
+
 <p align="center"><img src="assets/installation-1541-II.jpg" alt="Multi-Speeder V3 fitted in a Commodore 1541-II" width="560"></p>
 
 ---
@@ -96,17 +98,30 @@ The project deliberately builds bridges between the original machines and the ha
 
 | Drive | What you get | Repository |
 |---|---|---|
-| **1541, 1541-II** | 8 DOS banks, 512 KB RAM, PIA parallel port, extra ROM area for DOS extensions; RAMBoard-compatible for nibbler programs | [Switchless-Multi-Speeder-Commodore-1541](https://github.com/FraEgg/Switchless-Multi-Speeder-Commodore-1541) |
+| **1541, 1541-II** | two boards with the same circuit and firmware – one for the original 1541, one (SMD) for the 1541-II; 8 DOS banks, 512 KB RAM, PIA parallel port, extra ROM area for DOS extensions; RAMBoard-compatible for nibbler programs | [Switchless-Multi-Speeder-Commodore-1541](https://github.com/FraEgg/Switchless-Multi-Speeder-Commodore-1541) |
 | **External 1571** | 8 DOS banks, 512 KB RAM, PIA parallel port; Commodore DOS, DolphinDOS 3, DolphinDos26 and SpeedDos26 in the ready-made template | [Switchless-Multi-Speeder-Commodore-1571](https://github.com/FraEgg/Switchless-Multi-Speeder-Commodore-1571) |
 | **C128DCR (internal 1571)** | the same for the built-in drive, plus a kernal switcher that follows the DOS bank | [Switchless-Multi-Speeder-Commodore-C128DCR-1571](https://github.com/FraEgg/Switchless-Multi-Speeder-Commodore-C128DCR-1571) |
+| **Parallel cable** | adapter and cable from the drive to the user port of the C64 or C128 | [commodore-1541-parallel-port-adapter](https://github.com/FraEgg/commodore-1541-parallel-port-adapter-c64-c128-speeddos-dolphindos) |
 
 Each of the three repositories also holds the browser tool **MS-ROM-Builder** (`rom-builder/MS-ROM-Builder.html`): one tool for all three boards, for assembling your own EPROM images.
-| **Parallel cable** | adapter and cable from the drive to the user port of the C64 or C128 | [commodore-1541-parallel-port-adapter](https://github.com/FraEgg/commodore-1541-parallel-port-adapter-c64-c128-speeddos-dolphindos) |
 
 <p align="center">
 <img src="assets/board-1541.jpg" alt="Multi-Speeder V3 board for the 1541" width="380">
 <img src="assets/userport-adapter.jpg" alt="Parallel cable with user port board" width="380">
 </p>
+
+### Ordering the boards at PCBWay
+
+All boards can be made from the Gerber files in the repositories by any common PCB manufacturer, or ordered directly via my Shared Projects at PCBWay:
+
+| Board | PCBWay Shared Project |
+|---|---|
+| Multi-Speeder V3 for the original 1541 | [Switchless 8x Multi-Floppy-Speeder V3 for the 1541](https://www.pcbway.com/project/shareproject/Switchless_8x_Multi_Floppy_Speeder_V3_with_512_KB_RAM_for_the_Commodore_1541_flo_d740a89f.html) |
+| Multi-Speeder V3 for the 1541-II (SMD) | [Switchless 8x Multi-Floppy-Speeder V3 for the 1541-II](https://www.pcbway.com/project/shareproject/Switchless_8x_Multi_Floppy_Speeder_V3_with_512_KB_RAM_for_the_Commodore_1541_II_2c1b15b6.html) |
+| Multi-Speeder V3 for the external 1571 | [Switchless 8x Multi-Floppy-Speeder V3 for the external 1571](https://www.pcbway.com/project/shareproject/Switchless_8x_Multi_Floppy_Speeder_V3_with_512_KB_RAM_for_the_external_Commodore_fed52476.html) |
+| Multi-Speeder V3 for the C128DCR (internal 1571) | [Switchless 8x Multi-Floppy-Speeder for the C128DCR](https://www.pcbway.com/project/shareproject/Switchless_8x_Multi_Floppy_Speeder_with_32_KB_RAM_Expansion_for_the_Commodore_C1_557a83c8.html) |
+| Parallel port adapter U4 for the C128DCR | [Parallel Port Adapter U4](https://www.pcbway.com/project/shareproject/Parallelport_Adapter_U4_for_Switchless_8x_Multi_Floppy_Speeder_with_32_KB_RAM_Ex_558623e7.html) |
+| Kernal switcher U32 for the C128DCR | [C128/C64 U32 Kernal Switcher](https://www.pcbway.com/project/shareproject/C128_C64_U32_Kernal_Switcher_Adapter_for_Switchless_8x_Multi_Floppy_Speeder_with_f113e895.html) |
 
 ### Firmware: DolphinDos26
 
@@ -282,17 +297,30 @@ Das Projekt schlägt bewusst Brücken zwischen den Originalgeräten und der Hard
 
 | Laufwerk | Das bekommst du | Repository |
 |---|---|---|
-| **1541, 1541-II** | 8 DOS-Bänke, 512 KB RAM, PIA-Parallelport, zusätzlicher ROM-Bereich für DOS-Erweiterungen; RAMBoard-kompatibel für Nibbler-Programme | [Switchless-Multi-Speeder-Commodore-1541](https://github.com/FraEgg/Switchless-Multi-Speeder-Commodore-1541) |
+| **1541, 1541-II** | zwei Platinen mit gleicher Schaltung und Firmware – eine für die originale 1541, eine (SMD) für die 1541-II; 8 DOS-Bänke, 512 KB RAM, PIA-Parallelport, zusätzlicher ROM-Bereich für DOS-Erweiterungen; RAMBoard-kompatibel für Nibbler-Programme | [Switchless-Multi-Speeder-Commodore-1541](https://github.com/FraEgg/Switchless-Multi-Speeder-Commodore-1541) |
 | **Externe 1571** | 8 DOS-Bänke, 512 KB RAM, PIA-Parallelport; Commodore-DOS, DolphinDOS 3, DolphinDos26 und SpeedDos26 in der fertigen Vorlage | [Switchless-Multi-Speeder-Commodore-1571](https://github.com/FraEgg/Switchless-Multi-Speeder-Commodore-1571) |
 | **C128DCR (internes Laufwerk 1571)** | dasselbe für das eingebaute Laufwerk, dazu ein Kernal-Switcher, der der DOS-Bank folgt | [Switchless-Multi-Speeder-Commodore-C128DCR-1571](https://github.com/FraEgg/Switchless-Multi-Speeder-Commodore-C128DCR-1571) |
+| **Parallelkabel** | Adapter und Kabel vom Laufwerk zum Userport von C64 oder C128 | [commodore-1541-parallel-port-adapter](https://github.com/FraEgg/commodore-1541-parallel-port-adapter-c64-c128-speeddos-dolphindos) |
 
 In jedem der drei Repositorys liegt außerdem das Browser-Werkzeug **MS-ROM-Builder** (`rom-builder/MS-ROM-Builder.html`): ein Werkzeug für alle drei Platinen, mit dem sich eigene EPROM-Images zusammenstellen lassen.
-| **Parallelkabel** | Adapter und Kabel vom Laufwerk zum Userport von C64 oder C128 | [commodore-1541-parallel-port-adapter](https://github.com/FraEgg/commodore-1541-parallel-port-adapter-c64-c128-speeddos-dolphindos) |
 
 <p align="center">
 <img src="assets/board-1541.jpg" alt="Platine des Multi-Speeders V3 für die 1541" width="380">
 <img src="assets/userport-adapter.jpg" alt="Parallelkabel mit Userport-Platine" width="380">
 </p>
+
+### Platinen bei PCBWay bestellen
+
+Alle Platinen fertigt jeder übliche Leiterplattenhersteller aus den Gerber-Dateien in den Repositorys, oder sie werden direkt über meine Shared Projects bei PCBWay bestellt:
+
+| Platine | PCBWay Shared Project |
+|---|---|
+| Multi-Speeder V3 für die originale 1541 | [Switchless 8x Multi-Floppy-Speeder V3 für die 1541](https://www.pcbway.com/project/shareproject/Switchless_8x_Multi_Floppy_Speeder_V3_with_512_KB_RAM_for_the_Commodore_1541_flo_d740a89f.html) |
+| Multi-Speeder V3 für die 1541-II (SMD) | [Switchless 8x Multi-Floppy-Speeder V3 für die 1541-II](https://www.pcbway.com/project/shareproject/Switchless_8x_Multi_Floppy_Speeder_V3_with_512_KB_RAM_for_the_Commodore_1541_II_2c1b15b6.html) |
+| Multi-Speeder V3 für die externe 1571 | [Switchless 8x Multi-Floppy-Speeder V3 für die externe 1571](https://www.pcbway.com/project/shareproject/Switchless_8x_Multi_Floppy_Speeder_V3_with_512_KB_RAM_for_the_external_Commodore_fed52476.html) |
+| Multi-Speeder V3 für den C128DCR (internes Laufwerk 1571) | [Switchless 8x Multi-Floppy-Speeder für den C128DCR](https://www.pcbway.com/project/shareproject/Switchless_8x_Multi_Floppy_Speeder_with_32_KB_RAM_Expansion_for_the_Commodore_C1_557a83c8.html) |
+| Parallelport-Adapter U4 für den C128DCR | [Parallel Port Adapter U4](https://www.pcbway.com/project/shareproject/Parallelport_Adapter_U4_for_Switchless_8x_Multi_Floppy_Speeder_with_32_KB_RAM_Ex_558623e7.html) |
+| Kernal-Switcher U32 für den C128DCR | [C128/C64 U32 Kernal Switcher](https://www.pcbway.com/project/shareproject/C128_C64_U32_Kernal_Switcher_Adapter_for_Switchless_8x_Multi_Floppy_Speeder_with_f113e895.html) |
 
 ### Firmware: DolphinDos26
 
