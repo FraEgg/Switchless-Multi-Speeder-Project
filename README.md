@@ -103,7 +103,7 @@ The project deliberately builds bridges between the original machines and the ha
 | **C128DCR (internal 1571)** | the same for the built-in drive, plus a kernal switcher that follows the DOS bank | [Switchless-Multi-Speeder-Commodore-C128DCR-1571](https://github.com/FraEgg/Switchless-Multi-Speeder-Commodore-C128DCR-1571) |
 | **Parallel cable** | adapter and cable from the drive to the user port of the C64 or C128 | [commodore-1541-parallel-port-adapter](https://github.com/FraEgg/commodore-1541-parallel-port-adapter-c64-c128-speeddos-dolphindos) |
 
-Each of the three repositories also holds the browser tool **MS-ROM-Builder** (`rom-builder/MS-ROM-Builder.html`): one tool for all three boards, for assembling your own EPROM images.
+Each of the three repositories also holds the browser tool **MS-ROM-Builder** (`rom-builder/MS-ROM-Builder.html`): one tool for all three boards, for assembling your own EPROM images. Open it directly in the browser: [1541](https://fraegg.github.io/Switchless-Multi-Speeder-Commodore-1541/rom-builder/MS-ROM-Builder.html) · [1571](https://fraegg.github.io/Switchless-Multi-Speeder-Commodore-1571/rom-builder/MS-ROM-Builder.html) · [C128DCR](https://fraegg.github.io/Switchless-Multi-Speeder-Commodore-C128DCR-1571/rom-builder/MS-ROM-Builder.html).
 
 <p align="center">
 <img src="assets/board-1541.jpg" alt="Multi-Speeder V3 board for the 1541" width="380">
@@ -302,7 +302,7 @@ Das Projekt schlägt bewusst Brücken zwischen den Originalgeräten und der Hard
 | **C128DCR (internes Laufwerk 1571)** | dasselbe für das eingebaute Laufwerk, dazu ein Kernal-Switcher, der der DOS-Bank folgt | [Switchless-Multi-Speeder-Commodore-C128DCR-1571](https://github.com/FraEgg/Switchless-Multi-Speeder-Commodore-C128DCR-1571) |
 | **Parallelkabel** | Adapter und Kabel vom Laufwerk zum Userport von C64 oder C128 | [commodore-1541-parallel-port-adapter](https://github.com/FraEgg/commodore-1541-parallel-port-adapter-c64-c128-speeddos-dolphindos) |
 
-In jedem der drei Repositorys liegt außerdem das Browser-Werkzeug **MS-ROM-Builder** (`rom-builder/MS-ROM-Builder.html`): ein Werkzeug für alle drei Platinen, mit dem sich eigene EPROM-Images zusammenstellen lassen.
+In jedem der drei Repositorys liegt außerdem das Browser-Werkzeug **MS-ROM-Builder** (`rom-builder/MS-ROM-Builder.html`): ein Werkzeug für alle drei Platinen, mit dem sich eigene EPROM-Images zusammenstellen lassen. Direkt im Browser öffnen: [1541](https://fraegg.github.io/Switchless-Multi-Speeder-Commodore-1541/rom-builder/MS-ROM-Builder.html) · [1571](https://fraegg.github.io/Switchless-Multi-Speeder-Commodore-1571/rom-builder/MS-ROM-Builder.html) · [C128DCR](https://fraegg.github.io/Switchless-Multi-Speeder-Commodore-C128DCR-1571/rom-builder/MS-ROM-Builder.html).
 
 <p align="center">
 <img src="assets/board-1541.jpg" alt="Platine des Multi-Speeders V3 für die 1541" width="380">
